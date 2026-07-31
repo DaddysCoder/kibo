@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "@radix-ui/react-use-controllable-state": "^1.2.2",
+    "@radix-ui/react-use-controllable-state": "^1.2.6",
     "@repo/shadcn-ui": "workspace:*",
     "@shikijs/transformers": "^3.13.0",
     "lucide-react": "^0.545.0",
