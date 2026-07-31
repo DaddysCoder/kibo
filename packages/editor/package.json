@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "@floating-ui/dom": "^1.7.4",
+    "@floating-ui/dom": "^1.8.0",
     "@repo/shadcn-ui": "workspace:*",
     "@tiptap/core": "^3.6.6",
     "@tiptap/extension-code-block-lowlight": "^3.6.6",
